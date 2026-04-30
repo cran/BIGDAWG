@@ -10,7 +10,7 @@ cci(
   casenonex,
   controlnonex,
   cctable = NULL,
-  graph = TRUE,
+  graph = FALSE,
   design = "cohort",
   main,
   xlab,
@@ -18,7 +18,7 @@ cci(
   xaxis,
   yaxis,
   alpha = 0.05,
-  fisher.or = FALSE,
+  fisher.or = TRUE,
   exact.ci.or = TRUE,
   decimal = 2
 )
@@ -52,7 +52,7 @@ cci(
 
 \item{fisher.or}{whether odds ratio should be computed by the exact method}
 
-\item{exact.ci.or}{whether confidence limite of the odds ratio should be computed by the exact method}
+\item{exact.ci.or}{whether confidence limit of the odds ratio should be computed by the exact method}
 
 \item{decimal}{number of decimal places displayed}
 }

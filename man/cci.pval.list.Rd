@@ -7,10 +7,10 @@
 cci.pval.list(x)
 }
 \arguments{
-\item{x}{List of 2x2 matrices to apply the cci.pvalue function. List output of TableMaker.}
+\item{x}{List of 2x2 matrices to apply the cci.pval function. List output of TableMaker.}
 }
 \description{
-Variation of the cci.pvalue function
+Variation of the cci.pval function
 }
 \note{
 This function is for internal BIGDAWG use only.

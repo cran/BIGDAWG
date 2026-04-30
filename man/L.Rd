@@ -2,7 +2,7 @@
 % Please edit documentation in R/L.R
 \name{L}
 \alias{L}
-\title{Locus Analysis Function}
+\title{Locus Analysis Function 25Jun2025}
 \usage{
 L(loci.ColNames, Locus, genos, grp, Strict.Bin)
 }

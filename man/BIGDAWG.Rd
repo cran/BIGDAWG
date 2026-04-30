@@ -2,7 +2,7 @@
 % Please edit documentation in R/BIGDAWG.R
 \name{BIGDAWG}
 \alias{BIGDAWG}
-\title{BIGDAWG Main Wrapper Function}
+\title{BIGDAWG Main Wrapper Function v1.1 Livia Tran March 26, 2026}
 \usage{
 BIGDAWG(
   Data,
@@ -21,7 +21,8 @@ BIGDAWG(
   Return = FALSE,
   Output = TRUE,
   Merge.Output = FALSE,
-  Verbose = TRUE
+  Verbose = TRUE,
+  Data.Type = "Locus"
 )
 }
 \arguments{
@@ -58,6 +59,9 @@ BIGDAWG(
 \item{Merge.Output}{Logical Should analysis results be merged into a single file for easy access.}
 
 \item{Verbose}{Logical Should a summary of each analysis be displayed in console.}
+
+\item{Data.Type}{String describing the data type in the provided dataset. The
+default is set to 'Locus'. Options are 'Locus' or 'Motif'.}
 }
 \description{
 This is the main wrapper function for each analysis.

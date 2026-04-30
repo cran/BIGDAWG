@@ -1,3 +1,35 @@
+Changes in versoon 3.1.0 (2026-04-29)
+   o Removed reference to http://tools.immunogenomics.org from the DESCRIPTION.
+   o Added the Data.Type parameter to the BIGDAWG() function to identify the 'motif' data type.
+   o Added Livia Tran as a package author.
+
+Changes in version 3.0.9 (2025-06-25)
+   o Fixed "conditon has length >1" error in R v4.2+. Thanks to Ryan Chung for the report.
+   o Removed httr from Imports
+   o Updated URL to 'HLA Nomenclature Naming Alleles' page at hla.alleles.org
+   o Updated email address in vignette
+
+Changes in version 3.0.8 (2023-09-08)
+   o Updated bundled IMGT/HLA amino acid exon alignment to latest release (Release 3.53, 2023-07)
+
+Changes in version 3.0.7 (2023-06-22)
+   o Updated bundled IMGT/HLA amino acid exon alignment to latest release (Release 3.52.0, 2023-04)
+   o Bug fix for certain data tables
+
+Changes in version 3.0.6 (2022-10-17)
+   o Adjustment for data table read-ins
+   o Name change in an IMGT/HLA file
+   o Updated bundled IMGT/HLA amino acid exon alignment to latest release (Release 3.50.0, 2022-10)
+   o Calculation adjustment for Odds Ratio Tables. Thanks to Ben Solomon.
+
+Changes in version 3.0.5 (2022-09-12)
+   o Bug identified when using EVS.rm = T
+
+Changes in version 3.0.4 (2022-08-13)
+   o Bug identified when using R > v4.1
+   o Updated bundled IMGT/HLA amino acid exon alignment to latest release (Release 3.49, 2022-07).
+   o Adjustment to A test for reporting to file
+
 Changes in version 3.0.3 (2021-11-01)
    o Removed invariant positions from amino analysis output
    o Minor formatting changes to output files
