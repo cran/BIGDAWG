@@ -36,5 +36,5 @@ GLSconvert(
 \item{Cores.Lim}{Integer How many cores can be used.}
 }
 \description{
-Main Workhorse wrapper for cross converting columnar table to GL string representaion.
+Main Workhorse wrapper for cross converting columnar table to GL string representation.
 }

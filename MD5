@@ -1,6 +1,6 @@
-239145bd1759a80bb2a21d27cba18796 *DESCRIPTION
+207387614b1d6018dce3f83dd383706c *DESCRIPTION
 52db2192cfd8221c06391f8b623be1ab *NAMESPACE
-d7ba7af1638569c7b808452ad8ece362 *NEWS
+d36900c45969646f90933c1b877b654a *NEWS
 95b94fe2e439ad9b2209f55740300de8 *R/A.R
 7f6266c8e34b9f859089852664144b9e *R/A_ExonPtnAlign_functions.R
 257532ca02e7b9d1d7bb656702aae40d *R/A_support_functions.R
@@ -9,7 +9,7 @@ d7ba7af1638569c7b808452ad8ece362 *NEWS
 2116caabc34d6d4a7cd88be239c4400c *R/DRB_Parser.R
 c4f81e693f9e27c14e29ef7cbe140b79 *R/ErrLog.R
 8dc18a9c46cf4c961b84572b14492dfa *R/GL2TAB.R
-6125c5c24c6e5090d61697791680a7db *R/GLSconvert.R
+acab25c9c3a708d5a14a9e6e9d592242 *R/GLSconvert.R
 af5fb6eb7e14e0d4b8102f74b2181b93 *R/HWE.R
 2c27fb00c6e521c2d2d8e8f05786eef1 *R/HWE_support_functions.R
 2db0da4a50e022cfb28034918b96f42a *R/HWE_wrapper.R
@@ -26,10 +26,10 @@ c6fae075ecf7718df20a6b1b9a5a1f55 *R/check_functions.R
 632162a98efb80b26561d0cd207486c7 *R/sysdata.rda
 d222247287fe353c6a28225d2819db76 *R/update_wrapper.R
 aae035e279fbdaf58c4b2db15164c5cb *build/vignette.rds
-346549e674d047a928b8719444d84d94 *inst/doc/BIGDAWG.Rmd
-59d9f5726dcfad3e35d492533bff299f *inst/doc/BIGDAWG.html
-69c20aa3f0bb3e76d6f662977a574de5 *inst/doc/GLSconvert.Rmd
-53eeb588e624809b8334ac7bee80d282 *inst/doc/GLSconvert.html
+0bc6b24e099ae33ef00958a4052235f4 *inst/doc/BIGDAWG.Rmd
+3b41c9ce5ebe3f2ec8b4470d69e43d52 *inst/doc/BIGDAWG.html
+e22f5a4b8ff9b50f86ced2a1291901a5 *inst/doc/GLSconvert.Rmd
+19f0c4dd9130007f6a5fc3e7946b439c *inst/doc/GLSconvert.html
 29af8fe82d2f46c7a73b9ef13fc8d4cd *man/A.Rd
 0edc858fb1c54c95bc65e2fc7cc8db56 *man/A.wrapper.Rd
 b807f615ba80bc91a794676c55594ea8 *man/AA.df.check.Rd
@@ -68,7 +68,7 @@ b2f3811d7c20e8832011954f242aef76 *man/Format.Allele.Rd
 6c472d7838d911dff7cfcabcc139fe40 *man/GL2Tab.Loci.Rd
 5be6d93a3df270a691119903ed9227ae *man/GL2Tab.Sub.Rd
 6bff731aea169b2e66539cf2a0f40ac0 *man/GL2Tab.wrapper.Rd
-a4908f47216d8e2d415ede9c3dc6c680 *man/GLSconvert.Rd
+4b79a8ad4e5652ae491c18d53be1905a *man/GLSconvert.Rd
 70ca384414e7485225df2a7bec3b1e63 *man/GetField.Rd
 7796329565d423cb31c954f0d2018cb4 *man/GetFiles.Rd
 2984fd14158877e80e2a0c94976c0090 *man/H.MC.Rd
@@ -107,5 +107,5 @@ fa0903118a40a10bac8343556ca6f1e1 *man/getCS.Mat.Rd
 0d537c19315b9d478d384ca0108ddb51 *man/prepData.Rd
 1a1b45cb27d13376893fa2d50aa0b033 *man/rmABstrings.Rd
 09118ba9efb71521c8172fc07376a6e1 *man/summaryGeno.2.Rd
-346549e674d047a928b8719444d84d94 *vignettes/BIGDAWG.Rmd
-69c20aa3f0bb3e76d6f662977a574de5 *vignettes/GLSconvert.Rmd
+0bc6b24e099ae33ef00958a4052235f4 *vignettes/BIGDAWG.Rmd
+e22f5a4b8ff9b50f86ced2a1291901a5 *vignettes/GLSconvert.Rmd
